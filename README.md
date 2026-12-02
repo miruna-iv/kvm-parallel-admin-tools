@@ -4,7 +4,7 @@ An automated distributed systems management toolset inspired by standard `pdsh` 
 
 ---
 
-## Key Features
+##  Key Features
 
 - **Parallel Execution:** Uses background process spawning (`&`) and synchronization barriers (`wait`) to execute commands across cluster nodes concurrently rather than sequentially.
 - **Robust Environment Checks (Sanity Checking):** Pre-execution validation verifies necessary dependencies (`ssh`, `scp` via `command -v`) and validates mandatory CLI arguments, preventing execution failures early.
